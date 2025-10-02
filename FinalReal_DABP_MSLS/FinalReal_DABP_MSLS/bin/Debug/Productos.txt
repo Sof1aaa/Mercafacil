@@ -1,0 +1,18 @@
+VXG-2938,Whisky Old Times,95000
+QLM-8721,Manzanas Rojas,3500
+BNX-5023,Arequipe Artesanal,4500
+HTK-8810,Aguardiente Premium,53000
+RMD-6645,Queso Campesino,12000
+ZPL-9012,Piña Miel,4500
+GLR-7788,Leche Entera 1l,4500
+MWR-3310,Café Gourmet 250g,18000
+TXQ-5509,Pan Integral,3800
+VNZ-2247,Uvas Verdes,5200
+BVP-7116,Jamón de Pavo,8500
+XTA-4403,Cerveza Artesanal,8900
+CWB-6391,Sandía Entera,9000
+LGF-7008,Aceitunas Negras 200g,7000
+PYX-9112,Carne Res Premium kg,37000
+AWT-7238,Arroz Blanco,7800
+AWT-2548,Arroz Integral,9300
+AWT-1111,Arroz Negro,12000

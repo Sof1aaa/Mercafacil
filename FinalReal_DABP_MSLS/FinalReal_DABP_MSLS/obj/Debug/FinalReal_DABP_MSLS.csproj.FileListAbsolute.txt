@@ -1,0 +1,48 @@
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.exe.config
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.exe
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.pdb
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.AssemblyReference.cache
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Login.resources
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Properties.Resources.resources
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.GenerateResource.cache
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.CoreCompileInputs.cache
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.exe
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.pdb
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Inicio.resources
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.RegistrarVenta.resources
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.Facturas.resources
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.Inventario.resources
+C:\Users\lodon\source\repos\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.AgregarProducto.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.exe.config
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.exe
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.pdb
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.AssemblyReference.cache
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.AgregarProducto.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.Facturas.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.Inventario.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.RegistrarVenta.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.SolicitarProductos.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Inicio.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Login.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Properties.Resources.resources
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.GenerateResource.cache
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.CoreCompileInputs.cache
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.exe
+D:\Visual studio\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.pdb
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.exe.config
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.exe
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\bin\Debug\FinalReal_DABP_MSLS.pdb
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.AssemblyReference.cache
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.exe.config
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.AgregarProducto.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.Facturas.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.Inventario.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.RegistrarVenta.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Forms.SolicitarProductos.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Inicio.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Login.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.Properties.Resources.resources
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.GenerateResource.cache
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.csproj.CoreCompileInputs.cache
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.exe
+C:\Users\lodon\OneDrive\Desktop\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\FinalReal_DABP_MSLS\obj\Debug\FinalReal_DABP_MSLS.pdb

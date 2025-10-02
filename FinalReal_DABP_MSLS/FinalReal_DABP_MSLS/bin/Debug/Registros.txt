@@ -1,0 +1,7 @@
+Manzanas Rojas,1,3500,3500
+Whisky Old Times,1,95000,95000
+Arequipe Artesanal,0,4500,0
+Aguardiente Premium,0,53000,0
+Queso Campesino,0,12000,0
+Piña Miel,0,4500,0
+Leche Entera 1l,0,4500,0
